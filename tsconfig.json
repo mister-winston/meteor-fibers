@@ -1,0 +1,28 @@
+{
+	"include": [
+		"src/*.ts",
+		"src/*.js",
+		"test/*.ts",
+		"meteor-env.d.ts",
+		"types.d.ts"
+	],
+	"compilerOptions": {
+		"module": "preserve",
+		"moduleResolution": "bundler",
+		"target": "esnext",
+		"lib": ["esnext"],
+		"types": ["meteor", "node"],
+		"noEmit": true,
+		"allowJs": true,
+		"checkJs": true,
+		"strict": true,
+		"skipLibCheck": true,
+		"isolatedModules": true,
+		"paths": {
+			"meteor/winstonpos:fibers": ["./src/index.ts"],
+			"@mrwinston/fibers": [
+				"./.npm/package/node_modules/@mrwinston/fibers/dist/index.d.cts"
+			]
+		}
+	}
+}
